@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="35" height="26" viewBox="0 0 35 26" role="img">
+  <title>X</title>
+  <rect width="35" height="26" rx="8" fill="#39435b"/>
+  <g transform="translate(8.5 4) scale(.75)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white" fill="none"><path d="M3 3h5.1l13 18H16L3 3ZM20.6 3l-7.1 8.1m-3.3 3.2L3 21" stroke-width="1.8"/></g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="35" height="26" viewBox="0 0 35 26" role="img">
+  <title>笔记</title>
+  <rect width="35" height="26" rx="8" fill="#448882"/>
+  <g transform="translate(8.5 4) scale(.75)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white" fill="none"><path d="M12 6C9 4 6 3 2 4v15q5-1 10 2 5-3 10-2V4Q17 3 12 6Zm0 0v15"/></g>
+</svg>

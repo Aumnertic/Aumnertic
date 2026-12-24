@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="100" viewBox="0 0 440 100" role="img">
+  <title>aumn-agent · Owner</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .bot {animation: float 4s ease-in-out infinite}
+      .eyes {transform-origin: 0 -3px; animation: blink 6.4s ease-in-out infinite}
+      @keyframes float {0%, 100% {transform: translateY(1.5px)} 50% {transform: translateY(-2px)}}
+      @keyframes blink {0%, 61%, 65%, 100% {transform: scaleY(1)} 63% {transform: scaleY(.08)}}
+    }
+  </style>
+  <defs>
+    <path id="spark" d="M0-10Q1.5-1.5 8 0Q1.5 1.5 0 10Q-1.5 1.5-8 0Q-1.5-1.5 0-10" fill="#ffc454" stroke="#e7a03b" stroke-width="1"/>
+    <radialGradient id="halo"><stop stop-color="#8181bb" stop-opacity=".22"/><stop offset="1" stop-color="#8181bb" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x=".5" y=".5" width="439" height="99" rx="16" fill="#141824"/>
+  <ellipse cx="350" cy="50" rx="85" ry="50" fill="url(#halo)"/>
+  <g font-family="'Segoe UI',Ubuntu,sans-serif" font-size="14" fill="#c5cddb">
+    <text x="25" y="38" font-size="18" font-weight="600" fill="#9bb3e8">aumn-agent</text>
+    <g transform="translate(143 20)">
+      <rect width="65" height="24" rx="12" fill="#7ed9be" fill-opacity=".085" stroke="#7ed9be" stroke-opacity=".18"/>
+      <text x="32.5" y="16.2" text-anchor="middle" font-size="12.5" font-weight="600" fill="#7ed9be">Owner</text>
+    </g>
+    <circle cx="31" cy="66" r="5.5" fill="#dea584"/>
+    <text x="44" y="71">Rust</text>
+    <path d="m110 56 2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.9-5.4 2.9 1-6-4.4-4.3 6.1-.9Z" fill="#ffd271"/>
+    <text x="126" y="71"><tspan id="count">2</tspan> stars</text>
+  </g>
+  <defs>
+      <linearGradient id="case" x2=".1" y2="1"><stop stop-color="#fffaff"/><stop offset=".6" stop-color="#e9e5ff"/><stop offset="1" stop-color="#a9a3ed"/></linearGradient>
+      <linearGradient id="visor" x2=".2" y2="1"><stop stop-color="#515496"/><stop offset="1" stop-color="#232c57"/></linearGradient>
+    </defs>
+    <g transform="translate(350 52) rotate(-8)">
+      <ellipse cy="37" rx="24" ry="3.5" fill="#8b78d0" opacity=".18"/>
+      <g class="bot" stroke="#54508f" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M0-21v-10" fill="none"/>
+        <circle cy="-33" r="4.2" fill="#ffc077"/>
+        <path d="M-17 11Q-16 30 0 30T17 11" fill="url(#case)"/>
+        <ellipse cx="-23" cy="19" rx="5.5" ry="8" fill="url(#case)" transform="rotate(35 -23 19)"/>
+        <ellipse cx="34" cy="9" rx="5.6" ry="8.5" fill="url(#case)" transform="rotate(21 34 9)"/>
+        <rect x="-35" y="-12" width="70" height="21" rx="8" fill="#ed9ebd"/>
+        <rect x="-29" y="-23" width="58" height="41" rx="17" fill="url(#case)"/>
+        <rect x="-24" y="-16.5" width="48" height="28.5" rx="12.5" fill="url(#visor)" stroke="#2a315c"/>
+        <path class="eyes" d="M-15-2q3.2-8 6.4 0m15 0q3.2-8 6.4 0" fill="none" stroke="#94f6ff" stroke-width="2.8"/>
+        <path d="M-4 .5q3 4.2 6 0" stroke="#bbf4ff" fill="none"/>
+        <path d="M-18 3h4m26 0h4" stroke="#ffaccc" stroke-width="2.2"/>
+        <path d="M-19-17q3-3 11-3" fill="none" stroke="#fff" stroke-width="2.3"/>
+        <path d="M-2 22h5" stroke="#8e81d4" stroke-width="3.2"/>
+      </g>
+      <use href="#spark" transform="translate(43 -9) scale(.94)"/>
+      <use href="#spark" transform="translate(-41 12) scale(.7)"/>
+      <circle cx="36" cy="-21" r="2" fill="#e390b9"/>
+      <circle cx="-33" cy="-23" r="2.3" fill="#9486eb"/>
+    </g>
+</svg>

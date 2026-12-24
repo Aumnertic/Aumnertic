@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="35" height="26" viewBox="0 0 35 26" role="img">
+  <title>博客</title>
+  <rect width="35" height="26" rx="8" fill="#d27a43"/>
+  <g transform="translate(8.5 4) scale(.75)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white" fill="none"><circle cx="5.5" cy="18.5" r="2.2" stroke="none" fill="white"/><path d="M4 10a10 10 0 0 1 10 10M4 4a16 16 0 0 1 16 16" stroke-width="3.2"/></g>
+</svg>

@@ -9,6 +9,7 @@ on:
     paths:
       - README.md
       - .github/workflows/profile.yml
+      - .github/scripts/profile.mjs
 
 permissions:
   contents: write
@@ -72,11 +73,16 @@ jobs:
             assets/snake-light.svg?color_snake=#4a6296&color_dots=#ebedf2,#d6ddec,#9eb0d1,#5a75ab,#2c3e6b
             assets/snake-dark.svg?palette=github-dark&color_snake=#9bb3e8&color_dots=#1e2436,#283552,#384e7a,#5878b0,#9bb3e8
 
+      - name: Update project counts and align the language cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/scripts/profile.mjs
+
       - name: Commit refreshed images
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats-*.svg assets/languages-*.svg assets/snake-*.svg
+          git add assets/stats-*.svg assets/languages-*.svg assets/snake-*.svg assets/profile/{greptime,agent}-{light,dark}.svg
           if git diff --cached --quiet; then
             echo "Profile images are already up to date."
             exit 0

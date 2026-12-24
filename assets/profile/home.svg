@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="35" height="26" viewBox="0 0 35 26" role="img">
+  <title>主页</title>
+  <rect width="35" height="26" rx="8" fill="#536dbb"/>
+  <g transform="translate(8.5 4) scale(.75)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white" fill="none"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></g>
+</svg>

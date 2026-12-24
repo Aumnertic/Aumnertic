@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="35" height="26" viewBox="0 0 35 26" role="img">
+  <title>邮箱</title>
+  <rect width="35" height="26" rx="8" fill="#9066bc"/>
+  <g transform="translate(8.5 4) scale(.75)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white" fill="none"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></g>
+</svg>
