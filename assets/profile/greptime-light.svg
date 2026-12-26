@@ -24,7 +24,7 @@
     <g transform="translate(102 57)" fill="none" stroke="#7047b3" stroke-width="1.75">
       <circle cx="3.5" cy="3" r="2"/><circle cx="3.5" cy="14" r="2"/><circle cx="14" cy="8.5" r="2"/><path d="M3.5 5v7m1.7-8q2 4.5 6.8 4.5"/>
     </g>
-    <text x="126" y="71"><tspan id="count">18</tspan> merged PRs</text>
+    <text x="126" y="71"><tspan id="count">19</tspan> merged PRs</text>
   </g>
   <defs>
       <linearGradient id="case"><stop stop-color="#86a9fb"/><stop offset=".32" stop-color="#afd9ff"/><stop offset="1" stop-color="#6076db"/></linearGradient>
